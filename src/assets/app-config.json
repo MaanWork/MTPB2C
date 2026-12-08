@@ -1,0 +1,13 @@
+{
+  "ApiUrl1": "https://apps.alliance.co.tz/EwayAdminApiLive/",
+  "MotorApiUrl": "https://apps.alliance.co.tz/EwayMotorApiLive/",
+  "CommonApiUrl": "https://apps.alliance.co.tz/EwayCommonApiLive/",
+  "InsuranceId": "100019",
+  "ProductId": "125",
+  "SectionId": "160",
+  "DefaultMobileCode": "256",
+  "ShowOtpOnScreen": true,
+  "OtpResendSeconds": 30,
+  "BrandName": "Motor Third Party",
+  "GuestAuthPayload": "kjIeGIM/2PWZlQUsLQBGq0uOWULX0QWRTSfk2dEbvBjnTAK9luZv/9ir1ZMEPiDD4ccgJA4xIW5Km9gKJ+DaePwW5tyVDbTXW2Xf18ZvODaMJhNEV2QiwB8W7LxFFzGnt5+3eZt7jIeQM9ZbpCm6/U5emAvchppFSl+fHhFsY2ApKhnOdQyrL+jhC1QFOIhbJguJM8WzWFk80avvZEGeda1eu7cVnB8o2X2jhJhdiBIaTI5eeevnhzJVV46ozA96AOuA569DKORabFSO2KznTryiCQ3wwWQc/B9qAfeJizUA64Dnr0Mo5FpsVI7YrOdO1ijSMiMifMU="
+}
