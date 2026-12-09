@@ -505,3 +505,94 @@ app-select{display:block;min-width:0}
 .p-datepicker .p-datepicker-buttonbar{padding:4px 0 0}
 .p-datepicker .p-datepicker-buttonbar .p-button{padding:4px 8px;font-size:13px}
 @media(max-width:480px){.p-datepicker table td>span{width:1.9rem;height:1.9rem}}
+
+/* =====================================================================
+   RESPONSIVE SYSTEM — fits every screen from 320px wide upward.
+   Appended last so it overrides the earlier rules. Breakpoints:
+   900px (tablet: multi-column layouts collapse) · 640px (phone)
+   · 420px (small phone). Container padding is set per side on
+   purpose: the vertical padding of .al-hero-in, .al-trust-in etc.
+   must not be reset here.
+   ===================================================================== */
+html, body { max-width: 100%; overflow-x: hidden; }
+img { max-width: 100%; }
+.al-grid > *, .al-features > *, .al-products > *, .al-trust-in > *, .al-howto > *,
+.al-footer-in > *, .al-hero-in > *, .al-quote-grid > *, .al-pay-grid > *,
+.al-stack > *, .al-field, .al-card, .al-cta-band > div { min-width: 0; }
+.al-actions { flex-wrap: wrap; }
+.al-seg { max-width: 100%; }
+.scroll-x, .al-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+
+.al-products.is-single { grid-template-columns: minmax(0, 360px); }
+.al-container { padding-left: var(--space-8); padding-right: var(--space-8); }
+
+@media (max-width: 1024px) {
+  .al-container { padding-left: var(--space-6); padding-right: var(--space-6); }
+}
+
+@media (max-width: 900px) {
+  .al-hero-in { grid-template-columns: minmax(0, 1fr); }
+  .al-hero-in > .al-quotepanel { max-width: 560px; width: 100%; }
+  .al-features { grid-template-columns: minmax(0, 1fr); }
+  .al-trust-in { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .al-howto { grid-template-columns: repeat(2, minmax(0, 1fr)); row-gap: var(--space-8); }
+  .al-howto li::after { display: none; }
+  .al-footer-in { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .al-footer-in > :first-child { grid-column: 1 / -1; }
+  .al-cta-band { flex-direction: column; align-items: flex-start; }
+  .al-cta-band > .al-btn { width: 100%; }
+  .al-cta-band .disc { right: 24px; top: -36px; }
+  .al-topbar .al-container { height: auto; flex-wrap: wrap; padding-top: 6px; padding-bottom: 6px; gap: 2px var(--space-4); line-height: 18px; }
+  .al-topbar .al-push { margin-left: 0; }
+  .al-products { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .al-products.is-single { grid-template-columns: minmax(0, 360px); }
+}
+
+@media (max-width: 640px) {
+  /* Touch-friendly buttons: never wider than the screen, labels wrap instead */
+  .al-btn { white-space: normal; text-align: center; height: auto; min-height: 48px; padding: 12px var(--space-4); line-height: 1.25; }
+  .al-btn-sm { min-height: 40px; }
+  .al-input, .al-select { font-size: 16px; }
+  .al-trust-in { grid-template-columns: minmax(0, 1fr); gap: var(--space-4); padding-top: var(--space-6); padding-bottom: var(--space-6); }
+  .al-howto { grid-template-columns: minmax(0, 1fr); row-gap: var(--space-6); }
+  .al-howto li { padding-top: 0; padding-left: 56px; min-height: 40px; }
+  .al-products, .al-products.is-single { grid-template-columns: minmax(0, 1fr); }
+  .al-footer-base { flex-direction: column; gap: var(--space-2); }
+  .al-footer-in { gap: var(--space-6); }
+  .al-cta-band { padding: var(--space-6); }
+  .al-cta-band .disc { right: -24px; top: -36px; }
+  .al-section-hd h2, .al-quote-top h1 { font-size: 26px; line-height: 32px; }
+  .al-section-hd { margin-bottom: var(--space-6); }
+  .al-grid-2, .al-grid-3 { grid-template-columns: minmax(0, 1fr); }
+  .al-seg { display: flex; width: 100%; }
+  .al-seg button { flex: 1 1 0; padding: 0 var(--space-2); font-size: 13px; }
+  .al-quotepanel { padding: var(--space-6); }
+  .al-hero h1 { font-size: 32px; line-height: 38px; }
+  .al-hero .lead { font-size: 16px; line-height: 24px; }
+  .al-facts { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .al-facts div:nth-child(3n) { border-right: 1px solid var(--line); }
+  .al-facts div:nth-child(2n) { border-right: 0; }
+  .al-facts div:nth-last-child(-n+3) { border-bottom: 1px solid var(--line); }
+  .al-facts div:nth-last-child(-n+2) { border-bottom: 0; }
+  .al-table { font-size: 14px; }
+}
+
+@media (max-width: 420px) {
+  .al-container { padding-left: var(--space-4); padding-right: var(--space-4); }
+  .al-header-in { height: auto; min-height: 60px; padding-top: var(--space-2); padding-bottom: var(--space-2); flex-wrap: wrap; row-gap: var(--space-2); }
+  .al-header-in .al-nav { gap: var(--space-2); }
+  .al-hero h1 { font-size: 28px; line-height: 34px; }
+  .al-quotepanel { padding: var(--space-4); }
+  .al-quotepanel h2, .al-quote-top h1 { font-size: 22px; line-height: 28px; }
+  .al-section-hd h2 { font-size: 24px; line-height: 30px; }
+  .al-cta-band h2 { font-size: 22px; line-height: 28px; }
+  .al-card-bd, .al-card-hd { padding-left: var(--space-4); padding-right: var(--space-4); }
+  .al-card-hd { padding-top: var(--space-4); }
+  .al-premium .amt { font-size: 28px; line-height: 34px; }
+  .al-grand b, .al-paytotal b { font-size: 18px; }
+  .al-facts { grid-template-columns: minmax(0, 1fr); }
+  .al-facts div { border-right: 0 !important; }
+  .al-facts div:not(:last-child) { border-bottom: 1px solid var(--line) !important; }
+  .al-plate-chip { font-size: 18px; }
+  .al-compact .al-combo > app-select { width: 104px; }
+}

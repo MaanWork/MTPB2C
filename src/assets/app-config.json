@@ -1,7 +1,7 @@
 {
-  "ApiUrl1": "https://apps.alliance.co.tz/EwayAdminApiLive/",
-  "MotorApiUrl": "https://apps.alliance.co.tz/EwayMotorApiLive/",
-  "CommonApiUrl": "https://apps.alliance.co.tz/EwayCommonApiLive/",
+  "ApiUrl1": "http://154.72.81.122:8086/EwayAdminApi/",
+  "MotorApiUrl": "http://154.72.81.122:8086/EwayMotorApi/",
+  "CommonApiUrl": "http://154.72.81.122:8086/EwayCommonApi/",
   "InsuranceId": "100019",
   "ProductId": "125",
   "SectionId": "160",
